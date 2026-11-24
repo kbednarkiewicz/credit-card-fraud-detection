@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+joblib
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+xgboost==3.3.0
+shap
+matplotlib==3.9.2
+seaborn
+jupyter
