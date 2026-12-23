@@ -40,11 +40,13 @@ Identified and removed 1,081 duplicate rows (1,854 rows involved in duplicate gr
 
 3. Final Model & Evaluation
 Tuned XGBoost using RandomizedSearchCV and calibrated the decision cutoff with TunedThresholdClassifierCV (optimal threshold = 0.5327).
+
 **Final Test Set Performance:**
 - **PR-AUC:** `0.8295`
 - **F1-score:** `0.8621`
 - **Precision:** `0.9494`
 - **Recall:** `0.7895`
+
 Used SHAP (PermutationExplainer) to interpret global feature importance (V14, V4, V10, V12) and local single-transaction predictions.
 
 ## Getting started
@@ -79,7 +81,9 @@ uvicorn app.main:app --reload
 ```
 
 The API will be available at:
+
 API: http://127.0.0.1:8000
+
 Swagger UI: http://127.0.0.1:8000/docs
 
 **3. Reproducing the Results**
